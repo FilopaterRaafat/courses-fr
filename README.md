@@ -1,5 +1,7 @@
 # Training Center Platform
 
+Live demo: http://courses-fr.xo.je
+
 A training center website and management system built with Laravel and MySQL. It has a public site for visitors and a protected dashboard for admins.
 
 ## Features
